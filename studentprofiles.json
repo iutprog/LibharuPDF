@@ -1,0 +1,31 @@
+[
+  {
+    "name": "Alice Johnson",
+    "math": 95,
+    "science": 88,
+    "english": 92,
+    "profile": "https://schoolportal.com/students/alice"
+  },
+  {
+    "name": "Bob Smith",
+    "math": 78,
+    "science": 85,
+    "english": 80,
+    "profile": "https://schoolportal.com/students/bob"
+  }
+,
+    {
+        "name": "Charlie Brown",
+        "math": 82,
+        "science": 90,
+        "english": 85,
+        "profile": "https://schoolportal.com/students/charlie"
+    },
+    {
+        "name": "Diana Prince",
+        "math": 88,
+        "science": 92,
+        "english": 94,
+        "profile": "https://schoolportal.com/students/diana"
+    }
+    ]
